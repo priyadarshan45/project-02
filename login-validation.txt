@@ -1,0 +1,5 @@
+LOGIN VALIDATION
+
+1. Username cannot be empty.
+2. Password cannot be empty.
+3. Validate user credentials.
