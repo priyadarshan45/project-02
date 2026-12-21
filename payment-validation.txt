@@ -1,0 +1,5 @@
+PAYMENT VALIDATION
+
+1. Check payment amount.
+2. Validate payment method.
+3. Verify payment status.
