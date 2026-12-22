@@ -1,0 +1,10 @@
+RELEASE VERSION: 1.0
+
+Included Features:
+1. Login
+2. Payment
+
+Production hotfix:
+Payment processing issue fixed.
+
+Release status: Testing
