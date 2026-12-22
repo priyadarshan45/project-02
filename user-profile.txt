@@ -1,0 +1,7 @@
+
+Features:
+1. View profile
+2. Edit profile
+3. Update contact details
+
+Target Release: 1.1
