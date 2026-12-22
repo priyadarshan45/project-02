@@ -1,0 +1,7 @@
+RELEASE BUG FIX
+
+Bug: Payment status is displayed incorrectly.
+
+Fix: Corrected payment status display.
+
+Testing: Passed
